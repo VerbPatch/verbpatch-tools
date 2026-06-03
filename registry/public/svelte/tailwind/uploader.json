@@ -1,0 +1,12 @@
+{
+  "name": "uploader",
+  "dependencies": [
+    "@verbpatch/svelte-uploader"
+  ],
+  "files": [
+    {
+      "name": "styles.css",
+      "content": "body {\n  font-family: monospace;\n  padding: 20px;\n  line-height: 1.5;\n  color: #333;\n}\n\nh1,\nh2 {\n  border-bottom: 1px solid #ccc;\n  padding-bottom: 5px;\n}\n\nsection {\n  margin-bottom: 30px;\n  border: 1px solid #eee;\n  padding: 15px;\n}\n\n.file-item {\n  border: 1px solid #ddd;\n  padding: 10px;\n  margin-bottom: 10px;\n}\n\n.progress-bg {\n  background: #eee;\n  width: 100%;\n  height: 10px;\n  margin: 5px 0;\n}\n\n.progress-fg {\n  background: #4caf50;\n  height: 100%;\n  transition: width 0.2s;\n}\n\n.controls {\n  margin: 10px 0;\n  display: flex;\n  gap: 10px;\n}\n\npre {\n  background: #f4f4f4;\n  padding: 10px;\n  overflow: auto;\n  font-size: 12px;\n}\n\n.notifications-container {\n  position: fixed;\n  bottom: 20px;\n  right: 20px;\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n  z-index: 1000;\n}\n\n.notification {\n  background: #fff;\n  padding: 12px 20px;\n  border: 0 none;\n  border-bottom: 2px solid;\n  font-size: 14px;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  min-width: 250px;\n  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);\n  animation: slideIn 0.3s ease-out;\n  max-width: 300px;\n}\n\n.notification.success {\n  border-color: #4caf50;\n}\n\n.notification.error {\n  border-color: #f44336;\n}\n\n.notification.info {\n  border-color: #333;\n}\n\n.notification .close-btn {\n  margin-left: 15px;\n  cursor: pointer;\n  font-weight: bold;\n  font-size: 18px;\n  border: 0 none;\n  background: transparent;\n}\n\n.notification .close-btn:hover {\n  background: #000;\n  color: #fff;\n}\n\n@keyframes slideIn {\n  from {\n    transform: translateX(100%);\n    opacity: 0;\n  }\n\n  to {\n    transform: translateX(0);\n    opacity: 1;\n  }\n}\n\n#drop-zone {\n  border: 2px dashed #ccc;\n  padding: 40px;\n  text-align: center;\n  cursor: pointer;\n  margin-bottom: 10px;\n}\n\n#drop-zone.drag-over {\n  background: #e1f5fe;\n  border-color: #03a9f4;\n}\n"
+    }
+  ]
+}

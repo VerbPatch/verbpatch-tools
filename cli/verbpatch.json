@@ -1,0 +1,6 @@
+{
+  "framework": "react",
+  "style": "tailwind",
+  "componentsDir": "./src/components/ui",
+  "registryUrl": "https://registry.verbpatch.com"
+}

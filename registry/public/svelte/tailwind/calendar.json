@@ -1,0 +1,12 @@
+{
+  "name": "calendar",
+  "dependencies": [
+    "@verbpatch/svelte-calendar"
+  ],
+  "files": [
+    {
+      "name": "app.d.ts",
+      "content": "// See https://svelte.dev/docs/kit/types#app.d.ts\n// for information about these interfaces\ndeclare global {\n  namespace App {\n    // interface Error {}\n    // interface Locals {}\n    // interface PageData {}\n    // interface PageState {}\n    // interface Platform {}\n  }\n}\n\nexport {};\n"
+    }
+  ]
+}
